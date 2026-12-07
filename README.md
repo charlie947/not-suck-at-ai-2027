@@ -40,7 +40,7 @@ No Claude Code? Download a day's folder from `skills/` and upload it in the Skil
 | 21 | 25/12 | `day-21-second-opinion` | Plug in Gemini and Codex for a second opinion. |
 | 22 | 26/12 | `day-22-agent-team` | A team of helpers, one job each, plus a quality check. |
 | 23 | 27/12 | `day-23-automation` | Schedule a skill to run while you sleep. |
-| 24 | 28/12 | `day-24-hooks` | `CLAUDE. |
+| 24 | 28/12 | `day-24-hooks` | `CLAUDE.md` guides. A hook forces. |
 | 25 | 29/12 | `day-25-harness` | Check context, memory, tools and helpers connect. |
 | 26 | 30/12 | `day-26-github` | Put your first skill online, free. |
 | 27 | 31/12 | `day-27-clean-claude-md` | Every 6 months, start clean. |
