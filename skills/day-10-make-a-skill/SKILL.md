@@ -33,7 +33,7 @@ No terminal? In Cowork, press record, do the job once while you talk it through,
 
 ## Done when
 
-Close Claude, open it again and type /. Your new skill is in the list. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Close Claude, open it again and type /. Your new skill is in the list. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

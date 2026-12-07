@@ -32,7 +32,7 @@ Build my CLAUDE.md, the note you read before every chat. Treat it as a front des
 
 ## Done when
 
-Start a new chat and ask "Who am I?" It knows without you telling it. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Start a new chat and ask "Who am I?" It knows without you telling it. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

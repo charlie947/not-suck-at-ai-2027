@@ -37,7 +37,7 @@ Build my memory, so you stop making the same mistake twice.
 
 ## Done when
 
-Correct it once. Next session, it does not make that mistake again. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Correct it once. Next session, it does not make that mistake again. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

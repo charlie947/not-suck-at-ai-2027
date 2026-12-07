@@ -29,4 +29,4 @@ Set up how you show me work, so I stop scrolling walls of text.
 
 ## Done when
 
-Ask for a plan. A page opens in your browser instead of a wall of text. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a plan. A page opens in your browser instead of a wall of text. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.

@@ -31,7 +31,7 @@ Make every idea start from my own numbers. (This is RAG: you read my own data be
 
 ## Done when
 
-Ask for 5 ideas. Each one names a past post of yours and its numbers. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for 5 ideas. Each one names a past post of yours and its numbers. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

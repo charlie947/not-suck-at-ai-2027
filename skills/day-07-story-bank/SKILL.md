@@ -34,7 +34,7 @@ Then add this to my CLAUDE.md: "Before any personal post, pull a real story from
 
 ## Done when
 
-Ask for a post with a personal story. Every story in it is one you told it. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a post with a personal story. Every story in it is one you told it. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

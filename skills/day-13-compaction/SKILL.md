@@ -26,7 +26,7 @@ Make sure you never lose the thread in a long chat.
 
 ## Done when
 
-After a long chat, ask "What are we doing and what did we decide?" It still knows. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+After a long chat, ask "What are we doing and what did we decide?" It still knows. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

@@ -34,4 +34,4 @@ Test it now on something I want to build. Ask me what it is.
 
 ## Done when
 
-Ask for something new. You get a one-page brief and a few questions before any work starts. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for something new. You get a one-page brief and a few questions before any work starts. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.

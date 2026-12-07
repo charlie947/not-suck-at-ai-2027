@@ -31,7 +31,7 @@ Build my ban list from my own writing, not a list off the internet.
 
 ## Done when
 
-Ask for a post, then search it for the banned words. None are there. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a post, then search it for the banned words. None are there. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

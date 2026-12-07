@@ -37,4 +37,4 @@ Set me up in Claude Code. I'm new to this, so keep everything in plain English a
 
 ## Done when
 
-You open the folder and see `about-me.md`, a new file next to each of your 3 files, and `start-here.md`. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+You open the folder and see `about-me.md`, a new file next to each of your 3 files, and `start-here.md`. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.

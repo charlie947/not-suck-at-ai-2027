@@ -31,7 +31,7 @@ Build my design file from graphics I've actually shipped, so every visual looks 
 
 ## Done when
 
-Ask for a graphic. It uses your colours and fonts without being told. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a graphic. It uses your colours and fonts without being told. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

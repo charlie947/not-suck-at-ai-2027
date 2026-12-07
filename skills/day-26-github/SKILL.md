@@ -30,7 +30,7 @@ Put my best skill on GitHub, free, so anyone can install it.
 
 ## Done when
 
-A friend can install your skill with two lines. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+A friend can install your skill with two lines. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

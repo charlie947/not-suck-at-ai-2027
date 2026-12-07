@@ -30,7 +30,7 @@ Build my references folder, so you start from a proven shape instead of guessing
 
 ## Done when
 
-Ask for a graphic. It tells you which reference it took the shape from. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a graphic. It tells you which reference it took the shape from. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

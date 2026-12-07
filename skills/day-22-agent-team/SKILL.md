@@ -31,7 +31,7 @@ Build me an agent team for one process I do every week.
 
 ## Done when
 
-Hand it the job and walk away. You come back to a finished, scored output. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Hand it the job and walk away. You come back to a finished, scored output. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

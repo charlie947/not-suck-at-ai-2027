@@ -28,7 +28,7 @@ Test it now on one real question I need answered for work. Ask me what it is.
 
 ## Done when
 
-Ask one real question. You get a one-page answer, every claim has a link, and the file is saved in research/. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask one real question. You get a one-page answer, every claim has a link, and the file is saved in research/. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

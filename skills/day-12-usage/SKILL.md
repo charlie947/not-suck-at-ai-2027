@@ -40,4 +40,4 @@ Show me the two lists, so I can move any job you put in the wrong group.
 
 ## Done when
 
-Your usage and context show under every chat, so you see the limit coming before you hit it. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Your usage and context show under every chat, so you see the limit coming before you hit it. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.

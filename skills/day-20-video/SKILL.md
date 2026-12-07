@@ -29,7 +29,7 @@ Make a 10-second video of my best stat, using the hyperframes skill I just insta
 
 ## Done when
 
-Ask for a 10-second video of your best stat. You get an MP4 file. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+Ask for a 10-second video of your best stat. You get an MP4 file. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 

@@ -27,7 +27,7 @@ Put one skill on a timer, so it runs while I'm away.
 
 ## Done when
 
-The output is waiting for you at the time you set, without you opening Claude. Run this check with the user before you say the day is finished. If it fails, fix what you made and check again.
+The output is waiting for you at the time you set, without you opening Claude. Run this check with the user before you say the day is finished. If the check needs a fresh chat, give the user the exact words to type in a new chat, and check the files yourself now. If it fails, fix what you made and check again.
 
 ## Builds on
 
