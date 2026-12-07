@@ -1,0 +1,11 @@
+{
+  "name": "not-suck-at-ai-2027",
+  "owner": { "name": "Charlie Hills" },
+  "plugins": [
+    {
+      "name": "not-suck-at-ai-2027",
+      "source": "./",
+      "description": "27 Claude skills, one a day through December. By New Year's Eve, Claude works the way you do."
+    }
+  ]
+}
